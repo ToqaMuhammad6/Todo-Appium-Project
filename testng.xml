@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="QAcart ToDo App">
+    <listeners>
+        <listener class-name="com.qacart.listeners.TestListeners"></listener>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="Android">
+        <parameter name="deviceID" value="1401a8e6"></parameter>
+        <parameter name="deviceName" value="Android Device"></parameter>
+        <parameter name="platformName" value="Android"></parameter>
+        <classes>
+            <class name="com.qacart.testcases.LoginScreenTest"></class>
+        </classes>
+
+
+        </test>
+</suite>
